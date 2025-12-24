@@ -15,6 +15,6 @@ Scroll to the Security section.
 You’ll see a message about the blocked app with an Open Anyway button.
 Click Open Anyway, then confirm.
 
-#Windows
+# Windows
 1. Click More info
 2. Click Run anyway (this appears after “More info”)
