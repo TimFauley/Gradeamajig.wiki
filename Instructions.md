@@ -10,11 +10,11 @@ Once you have copied the class class list, make sure it is in plain text format 
 
 If you do have permissions to download the CSV file, download it instead and name it the same way.
 
-##Earned Points Header
+## Earned Points Header
 This is the header of the column in the CSV file that represents the total points earned by the student (the numerator in the grade calculation).
 
-##Total Possible Points
+## Total Possible Points
 This is the total possible points the student could have earned to this point (the denominator in the grade calculation).
 
-##Additional Points Headers
+## Additional Points Headers
 These are the headers for the columns in the CSV file for additional points to be added to the earned points. These will be manually added to the Earned Points. 
